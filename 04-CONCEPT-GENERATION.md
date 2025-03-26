@@ -11,3 +11,18 @@
 | 7       | Change drill bits easily        | The spindle should support quick bit changes |
 | 8       | Work on different materials     | The machine should have multiple speed settings for various materials |
 | 9       | Illuminate the work area        | A built-in work light should be included for better visibility |
+
+
+### CONCEPT DESIGN  
+
+| Serial No | Description                        | Objective | Function  | Constraint |
+|-----------|------------------------------------|-----------|-----------|------------|
+| 1         | Compact and space-efficient       | *         | *         | *          |
+| 2         | Adjustable drilling speed         | *         | *         | Motor power limitations |
+| 3         | High drilling precision           | *         | *         | Requires depth stop mechanism |
+| 4         | Sturdy and durable structure      | *         | *         | Heavy material usage |
+| 5         | Safety features (emergency stop, guard) | *   | *         | Must comply with safety standards |
+| 6         | Easy operation and user-friendly  | *         | *         | Requires simple control interface |
+| 7         | Quick drill bit replacement       | *         | *         | Compatible with standard bits |
+| 8         | Suitable for various materials    | *         | *         | Requires multiple speed settings |
+| 9         | Integrated work light             | *         | *         | Power consumption limit |
