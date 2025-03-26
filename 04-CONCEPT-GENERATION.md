@@ -1,4 +1,5 @@
 | TEAM 06 | FUNCTIONS FROM USER PERSPECTIVE | FUNCTIONS FROM DESIGNER PERSPECTIVE |
+
 | 1       | Drill a hole                    | The machine should drill at different depths and angles |
 | 2       | Adjust drilling speed           | The machine should have variable speed control |
 | 3       | Ensure precision                | The drill press should have a depth stop mechanism |
