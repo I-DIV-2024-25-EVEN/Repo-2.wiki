@@ -21,3 +21,66 @@
 | 19 | Should the machine have a dust collection system? | Optional | | * | |
 | 20 | What is the spindle speed range? | 500 - 3000 RPM | | * | * |
 | 21 | Should it support belt-driven speed adjustment? | Yes | * | | |
+
+
+
+
+
+PROBLEM DEFINATTION
+Here is the Bench Drill Press - Problem Definition formatted like the image you shared:
+
+PROBLEM DEFINITION
+
+Design a Bench Drill Press that is efficient, safe, and user-friendly. It should have adjustable speed, a sturdy structure, and a compact design suitable for small workshops. The machine should ensure precision drilling, provide stability, and allow variable speed control for different materials. Safety features like an emergency stop, a protective guard, and a depth stop should be included. The machine should be easy to maintain, cost-effective, and durable for long-term use.
+
+DESCRIPTION - OBJECTIVE
+
+DESCRIPTION	OBJECTIVE
+Less space consumption	*
+Adjustable drilling speed	*
+High precision	*
+Sturdy and durable structure	*
+Safety features (emergency stop, guard)	*
+User-friendly operation	*
+
+DESCRIPTION - OBJECTIVE - CONSTRAINT
+
+DESCRIPTION	OBJECTIVE	CONSTRAINT
+Less space consumption	*	Compact design required
+Adjustable drilling speed	*	Motor power limitations
+High precision	*	Depth stop and stable base required
+Sturdy and durable structure	*	Heavy material usage
+Safety features	*	Must comply with industry safety standards
+User-friendly operation	*	Requires simple control interface
+
+DESCRIPTION - FUNCTION
+
+DESCRIPTION	FUNCTION
+Sense user input	*
+Adjust drilling speed	*
+Provide stable operation	*
+Ensure precise depth control	*
+Allow multiple material drilling	*
+Emergency stop functionality	*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
