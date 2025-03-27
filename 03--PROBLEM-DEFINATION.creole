@@ -78,7 +78,6 @@ Design a Bench Drill Press that is efficient, safe, and user-friendly. It should
 
 
 | Sl no | Function | Sub-functions | Features | Constraints |
-|------|-----------|---------------|----------|-------------|
 | 1 | Power Transmission | Direct drive motor, Belt and pulley system, Gear-based mechanism, Hydraulic system | Efficient power transfer, smooth operation | Must be energy-efficient |
 | 2 | Stability | Heavy cast iron base, Anti-vibration pads, Clamping system, Adjustable leveling feet | Reduces vibration, ensures balance | Should withstand high forces |
 | 3 | Speed Adjustment | Variable speed dial, Step pulley system, Automatic speed sensor, Manual crank adjuster | Allows control over drilling speed | Speed range should be wide |
