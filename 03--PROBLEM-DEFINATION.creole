@@ -1,5 +1,5 @@
 | Sl No | Questions | Answers | Objective | Function | Constraint |
-
+|-- | -- | -- | -- | -- | --|
 | 1 | What should be the Space consumption of the Machine? | 2-4 square feet | * | * | |
 | 2 | What should be the Power consumption of the Machine? | Moderate (as per motor rating) | * | | * |
 | 3 | What should be the Power Source? | Electrical (Single-phase or Three-phase) | * | | * |
