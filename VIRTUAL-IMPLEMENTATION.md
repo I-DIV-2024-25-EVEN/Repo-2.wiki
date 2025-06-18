@@ -15,3 +15,4 @@ https://www.google.com/url?sa=i&url=https%3A%2F%2Fmechanicsmap.psu.edu%2Fwebsite
 ## DC motor 
 https://www.google.com/url?sa=i&url=https%3A%2F%2Fblog.orientalmotor.com%2Ftechnical-manual-series-brushless-motor-structure-and-principles&psig=AOvVaw1DNoQrlJYFHOVnKu23DNeK&ust=1750333017379000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCPDis-bw-o0DFQAAAAAdAAAAABAE
 
+https://blog.orientalmotor.com/hubfs/image-png-May-25-2021-08-24-36-14-PM.png
